@@ -1,0 +1,6 @@
+{
+  "url": "https://mastodon.social/api/v1/trends/tags?limit=20",
+  "retrievedAt": "2026-12-20T06:24:27.941Z",
+  "sha256": "90a79f6fe620ab340058eba51fcd32cf5f8e49db4e5100edf2b89a04d00d3ab5",
+  "path": "data/live/captures/2026-12-20T06-24-27-941Z-90a79f6fe620.json"
+}

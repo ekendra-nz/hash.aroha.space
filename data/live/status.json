@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-19T06:16:00.057Z",
+  "checkedAt": "2026-12-20T06:24:27.941Z",
   "source": "https://mastodon.social/api/v1/trends/tags?limit=20",
   "appendedDays": [
-    "2026-12-18"
+    "2026-12-19"
   ],
-  "end": "2026-12-18",
-  "expectedThrough": "2026-12-18",
+  "end": "2026-12-19",
+  "expectedThrough": "2026-12-19",
   "stale": false,
   "changed": true,
-  "capture": "data/live/captures/2026-12-19T06-16-00-057Z-55b628658d30.json"
+  "capture": "data/live/captures/2026-12-20T06-24-27-941Z-90a79f6fe620.json"
 }
