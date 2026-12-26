@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T07:41:37.231Z",
+  "generatedAt": "2026-12-26T07:18:37.890Z",
   "title": "The Hashtag Zeitgeist · one chronological attention timeline",
   "sources": [
     {
@@ -43,9 +43,9 @@
   ],
   "coverage": {
     "start": "2008-09-09",
-    "end": "2026-12-24",
-    "observedDays": 6108,
-    "candidateTags": 673,
+    "end": "2026-12-25",
+    "observedDays": 6109,
+    "candidateTags": 679,
     "limitations": [
       "No complete continuous global archive from hashtag inception in 2007 is available in this build.",
       "Coverage gaps and vocabulary selection remain; full raw evidence is retained locally for audit."
